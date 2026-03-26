@@ -1,7 +1,7 @@
 # JD Sports KPI Risk Detection
 ### Behavioural Anomaly Detection Framework for Retail Loss Prevention
 
-**MSc Business Analytics — Bayes Business School | Ryan Stokes-Pack**
+ Ryan Stokes-Pack**
 
 ---
 
